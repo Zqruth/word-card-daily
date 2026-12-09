@@ -1,0 +1,63 @@
+{
+  "day": 40,
+  "theme": "阶段大复习：记一个词，会一串词",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "hope",
+    "phonetic": "/həʊp/",
+    "pos": "v.",
+    "meaning": "希望",
+    "example": "I hope for a sunny day.",
+    "exampleZh": "我希望是个晴天。"
+  },
+  "root": {
+    "part": "hope",
+    "meaning": "希望",
+    "logic": "hope 也是老树干。hopeful、hopeless、hopefully——戴 -ful 和 -less，再加 -ly。和 care 一样，一棵树长出一串词。"
+  },
+  "family": [
+    {
+      "word": "hopeful",
+      "formula": "hope + ful",
+      "phonetic": "/ˈhəʊpfl/",
+      "pos": "adj.",
+      "meaning": "有希望的",
+      "example": "He is hopeful about the game.",
+      "exampleZh": "他对比赛充满希望。"
+    },
+    {
+      "word": "hopeless",
+      "formula": "hope + less",
+      "phonetic": "/ˈhəʊpləs/",
+      "pos": "adj.",
+      "meaning": "没希望的",
+      "example": "The situation is not hopeless.",
+      "exampleZh": "情况并非没有希望。"
+    },
+    {
+      "word": "hopefully",
+      "formula": "hopeful + ly",
+      "phonetic": "/ˈhəʊpfəli/",
+      "pos": "adv.",
+      "meaning": "满怀希望地",
+      "example": "Hopefully, it won't rain.",
+      "exampleZh": "但愿不会下雨。"
+    },
+    {
+      "word": "hopelessness",
+      "formula": "hopeless + ness",
+      "phonetic": "/ˈhəʊpləsnəs/",
+      "pos": "n.",
+      "meaning": "绝望",
+      "example": "Hope replaced his hopelessness.",
+      "exampleZh": "希望取代了他的绝望。"
+    }
+  ],
+  "rule": {
+    "formula": "老规矩大全：-ful / -less / -ly / -ness",
+    "tip": "<b>hope → hopeful / hopeless / hopefully</b>。记一个树干，会一串词——这就是这 40 天的全部秘密。"
+  },
+  "nextWord": "结业啦 🎉",
+  "speakRate": 0.85
+}

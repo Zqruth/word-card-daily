@@ -1,0 +1,63 @@
+{
+  "day": 36,
+  "theme": "复习日：名词 + -y 变形容词，再戴 un-",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "luck",
+    "phonetic": "/lʌk/",
+    "pos": "n.",
+    "meaning": "运气",
+    "example": "Good luck to you!",
+    "exampleZh": "祝你好运！"
+  },
+  "root": {
+    "part": "luck",
+    "meaning": "运气",
+    "logic": "day7 学过 rain → rainy。今天用 luck：加 -y 变 lucky（幸运的），戴 un- 变 unlucky（不幸的）。一棵树，四种戴法。"
+  },
+  "family": [
+    {
+      "word": "lucky",
+      "formula": "luck + y",
+      "phonetic": "/ˈlʌki/",
+      "pos": "adj.",
+      "meaning": "幸运的",
+      "example": "You are a lucky boy.",
+      "exampleZh": "你是个幸运的男孩。"
+    },
+    {
+      "word": "unlucky",
+      "formula": "un + lucky",
+      "phonetic": "/ʌnˈlʌki/",
+      "pos": "adj.",
+      "meaning": "不幸的",
+      "example": "He is unlucky today.",
+      "exampleZh": "他今天不走运。"
+    },
+    {
+      "word": "luckily",
+      "formula": "lucky → lucki + ly",
+      "phonetic": "/ˈlʌkɪli/",
+      "pos": "adv.",
+      "meaning": "幸运地",
+      "example": "Luckily, we caught the bus.",
+      "exampleZh": "幸运的是，我们赶上了公交。"
+    },
+    {
+      "word": "luckiness",
+      "formula": "lucky → lucki + ness",
+      "phonetic": "/ˈlʌkinəs/",
+      "pos": "n.",
+      "meaning": "幸运",
+      "example": "Her luckiness amazed us.",
+      "exampleZh": "她的好运让我们惊讶。"
+    }
+  ],
+  "rule": {
+    "formula": "名词 + <em>-y</em> = 有…的　｜　<em>un-</em> = 不…",
+    "tip": "老规矩换新词：<b>luck → lucky / unlucky</b>，就像 rain → rainy、happy → unhappy。"
+  },
+  "nextWord": "health",
+  "speakRate": 0.85
+}

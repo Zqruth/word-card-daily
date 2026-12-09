@@ -1,0 +1,54 @@
+{
+  "day": 38,
+  "theme": "复习日：-er 指人 + 双写",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "shop",
+    "phonetic": "/ʃɒp/",
+    "pos": "v.",
+    "meaning": "购物",
+    "example": "I shop with my mom.",
+    "exampleZh": "我和妈妈去购物。"
+  },
+  "root": {
+    "part": "shop",
+    "meaning": "购物",
+    "logic": "shop 末尾是重读的 p。加 -er 指人时双写 p：shopper（购物的人）。加 -ing 也双写：shopping。"
+  },
+  "family": [
+    {
+      "word": "shopper",
+      "formula": "shop → shopp + er",
+      "phonetic": "/ˈʃɒpə(r)/",
+      "pos": "n.",
+      "meaning": "购物的人",
+      "example": "She is a careful shopper.",
+      "exampleZh": "她是个细心的购物者。"
+    },
+    {
+      "word": "shopping",
+      "formula": "shop → shopp + ing",
+      "phonetic": "/ˈʃɒpɪŋ/",
+      "pos": "n.",
+      "meaning": "购物",
+      "example": "We go shopping on Sunday.",
+      "exampleZh": "我们周日去购物。"
+    },
+    {
+      "word": "shopkeeper",
+      "formula": "shop + keeper",
+      "phonetic": "/ˈʃɒpkiːpə(r)/",
+      "pos": "n.",
+      "meaning": "店主",
+      "example": "The shopkeeper is friendly.",
+      "exampleZh": "店主很友好。"
+    }
+  ],
+  "rule": {
+    "formula": "<em>-er</em> = 做这件事的人；重读短词先<em>双写</em>",
+    "tip": "和 day35 的 bigger 一样：<b>shop → shopper / shopping</b>（双写 p）。"
+  },
+  "nextWord": "run",
+  "speakRate": 0.85
+}

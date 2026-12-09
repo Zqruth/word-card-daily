@@ -1,0 +1,63 @@
+{
+  "day": 40,
+  "theme": "阶段大复习：care 这棵树，戴满帽子",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "care",
+    "phonetic": "/keə(r)/",
+    "pos": "v.",
+    "meaning": "关心；照顾",
+    "example": "I care about you.",
+    "exampleZh": "我关心你。"
+  },
+  "root": {
+    "part": "care",
+    "meaning": "关心",
+    "logic": "care 是第一天就见过的老树干。今天把学过的帽子全戴一遍：-ful、-less、-ly、-ing，看看一棵树能长出多少词。"
+  },
+  "family": [
+    {
+      "word": "careful",
+      "formula": "care + ful",
+      "phonetic": "/ˈkeəfl/",
+      "pos": "adj.",
+      "meaning": "小心的",
+      "example": "Be careful on the road.",
+      "exampleZh": "在路上要小心。"
+    },
+    {
+      "word": "careless",
+      "formula": "care + less",
+      "phonetic": "/ˈkeələs/",
+      "pos": "adj.",
+      "meaning": "粗心的",
+      "example": "He made a careless mistake.",
+      "exampleZh": "他犯了个粗心的错误。"
+    },
+    {
+      "word": "carefully",
+      "formula": "careful + ly",
+      "phonetic": "/ˈkeəfəli/",
+      "pos": "adv.",
+      "meaning": "小心地",
+      "example": "She wrote the answer carefully.",
+      "exampleZh": "她小心地写下答案。"
+    },
+    {
+      "word": "caring",
+      "formula": "care + ing",
+      "phonetic": "/ˈkeərɪŋ/",
+      "pos": "adj.",
+      "meaning": "体贴的",
+      "example": "He is a caring brother.",
+      "exampleZh": "他是个体贴的哥哥。"
+    }
+  ],
+  "rule": {
+    "formula": "阶段总复习：一个树干，多种戴法",
+    "tip": "一个月我们学了 -ful/-less、-er、-y、un-、-ly、re-、-ness、比较级。<b>care</b> 这棵树就能戴好几顶。"
+  },
+  "nextWord": "hope",
+  "speakRate": 0.85
+}

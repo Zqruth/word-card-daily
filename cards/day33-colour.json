@@ -1,0 +1,63 @@
+{
+  "day": 33,
+  "theme": "复习日：给老树干戴 -ful 和 -less",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "colour",
+    "phonetic": "/ˈkʌlə(r)/",
+    "pos": "n.",
+    "meaning": "颜色",
+    "example": "What colour is your bag?",
+    "exampleZh": "你的包是什么颜色？"
+  },
+  "root": {
+    "part": "colour",
+    "meaning": "颜色",
+    "logic": "colour 在 day22 出现过。今天复习老规矩：-ful 是“有…的”，-less 是“没有…的”。colourful 五颜六色，colourless 没有颜色。"
+  },
+  "family": [
+    {
+      "word": "colourful",
+      "formula": "colour + ful",
+      "phonetic": "/ˈkʌləfl/",
+      "pos": "adj.",
+      "meaning": "多彩的",
+      "example": "The garden is colourful in spring.",
+      "exampleZh": "春天花园五彩缤纷。"
+    },
+    {
+      "word": "colourless",
+      "formula": "colour + less",
+      "phonetic": "/ˈkʌlələs/",
+      "pos": "adj.",
+      "meaning": "无色的",
+      "example": "Water is colourless.",
+      "exampleZh": "水是无色的。"
+    },
+    {
+      "word": "colourfully",
+      "formula": "colourful + ly",
+      "phonetic": "/ˈkʌləfəli/",
+      "pos": "adv.",
+      "meaning": "多彩地",
+      "example": "The room was colourfully decorated.",
+      "exampleZh": "房间被装饰得五彩缤纷。"
+    },
+    {
+      "word": "colourfulness",
+      "formula": "colourful + ness",
+      "phonetic": "/ˈkʌləflnəs/",
+      "pos": "n.",
+      "meaning": "多彩",
+      "example": "I love the colourfulness of autumn.",
+      "exampleZh": "我喜欢秋天的五彩斑斓。"
+    }
+  ],
+  "rule": {
+    "formula": "词 + <em>-ful</em> = 充满…的　｜　词 + <em>-less</em> = 没有…的",
+    "tip": "这是第一天就学的老规矩。今天换成 colour 再戴一遍：<b>colourful / colourless</b>。老朋友，新衣服。"
+  },
+  "nextWord": "peace",
+  "speakRate": 0.85
+}

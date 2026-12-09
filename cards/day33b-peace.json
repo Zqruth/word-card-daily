@@ -1,0 +1,63 @@
+{
+  "day": 33,
+  "theme": "复习日：同一顶帽子换棵树",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "peace",
+    "phonetic": "/piːs/",
+    "pos": "n.",
+    "meaning": "和平；安静",
+    "example": "We all want peace.",
+    "exampleZh": "我们都想要和平。"
+  },
+  "root": {
+    "part": "peace",
+    "meaning": "和平",
+    "logic": "peace 是树干。戴 -ful 帽变 peaceful（和平的、安静的），戴 -less 帽变 peaceless（不安宁的）。再加 -ly 说“怎么样地”。"
+  },
+  "family": [
+    {
+      "word": "peaceful",
+      "formula": "peace + ful",
+      "phonetic": "/ˈpiːsfl/",
+      "pos": "adj.",
+      "meaning": "和平的；安静的",
+      "example": "The village is peaceful at night.",
+      "exampleZh": "夜里村子很宁静。"
+    },
+    {
+      "word": "peacefully",
+      "formula": "peaceful + ly",
+      "phonetic": "/ˈpiːsfəli/",
+      "pos": "adv.",
+      "meaning": "平静地",
+      "example": "The children slept peacefully.",
+      "exampleZh": "孩子们睡得很安稳。"
+    },
+    {
+      "word": "peaceless",
+      "formula": "peace + less",
+      "phonetic": "/ˈpiːsləs/",
+      "pos": "adj.",
+      "meaning": "不安宁的",
+      "example": "The peaceless crowd grew noisy.",
+      "exampleZh": "不安宁的人群变得吵闹。"
+    },
+    {
+      "word": "peacemaker",
+      "formula": "peace + maker",
+      "phonetic": "/ˈpiːsmeɪkə(r)/",
+      "pos": "n.",
+      "meaning": "调解人",
+      "example": "The teacher was a peacemaker.",
+      "exampleZh": "老师当了回调解人。"
+    }
+  ],
+  "rule": {
+    "formula": "名词 + <em>-ful / -less</em> = 形容词",
+    "tip": "同一顶帽子换棵树：<b>peace → peaceful / peaceless</b>，就像 care → careful / careless。"
+  },
+  "nextWord": "tall",
+  "speakRate": 0.85
+}

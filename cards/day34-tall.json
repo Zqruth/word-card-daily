@@ -1,0 +1,54 @@
+{
+  "day": 34,
+  "theme": "规则比较级：短词加 -er 变「更…」",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "tall",
+    "phonetic": "/tɔːl/",
+    "pos": "adj.",
+    "meaning": "高的",
+    "example": "My brother is very tall.",
+    "exampleZh": "我哥哥个子很高。"
+  },
+  "root": {
+    "part": "tall",
+    "meaning": "高的",
+    "logic": "day29 学过 bad → worse → worst 这种“不听话”的变化。今天学规矩的：tall 这种短词，加 -er 变“更高”，加 -est 变“最高”。"
+  },
+  "family": [
+    {
+      "word": "taller",
+      "formula": "tall + er",
+      "phonetic": "/ˈtɔːlə(r)/",
+      "pos": "adj.",
+      "meaning": "更高的",
+      "example": "He is taller than me.",
+      "exampleZh": "他比我高。"
+    },
+    {
+      "word": "tallest",
+      "formula": "tall + est",
+      "phonetic": "/ˈtɔːlɪst/",
+      "pos": "adj.",
+      "meaning": "最高的",
+      "example": "She is the tallest in our class.",
+      "exampleZh": "她是我们班最高的。"
+    },
+    {
+      "word": "tallness",
+      "formula": "tall + ness",
+      "phonetic": "/ˈtɔːlnəs/",
+      "pos": "n.",
+      "meaning": "高度",
+      "example": "The tallness of the tree surprised us.",
+      "exampleZh": "这棵树的高度让我们惊讶。"
+    }
+  ],
+  "rule": {
+    "formula": "短词 + <em>-er</em> = 更…　｜　+ <em>-est</em> = 最…",
+    "tip": "两个东西比，用 -er：<b>taller</b>；三个以上比，用 -est：<b>tallest</b>。比 bad → worse 那种要规矩得多。"
+  },
+  "nextWord": "short",
+  "speakRate": 0.85
+}

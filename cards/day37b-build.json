@@ -1,0 +1,63 @@
+{
+  "day": 37,
+  "theme": "复习日：re- 换棵树再搭",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "build",
+    "phonetic": "/bɪld/",
+    "pos": "v.",
+    "meaning": "建造",
+    "example": "They build a house.",
+    "exampleZh": "他们盖一所房子。"
+  },
+  "root": {
+    "part": "build",
+    "meaning": "建造",
+    "logic": "build 也是 day13 的老树干。rebuild 是重建，builder 是建筑工，building 是建筑物。一棵树，四个词。"
+  },
+  "family": [
+    {
+      "word": "rebuild",
+      "formula": "re + build",
+      "phonetic": "/ˌriːˈbɪld/",
+      "pos": "v.",
+      "meaning": "重建",
+      "example": "They rebuilt the old bridge.",
+      "exampleZh": "他们重建了那座旧桥。"
+    },
+    {
+      "word": "builder",
+      "formula": "build + er",
+      "phonetic": "/ˈbɪldə(r)/",
+      "pos": "n.",
+      "meaning": "建筑工人",
+      "example": "My uncle is a builder.",
+      "exampleZh": "我叔叔是建筑工人。"
+    },
+    {
+      "word": "building",
+      "formula": "build + ing",
+      "phonetic": "/ˈbɪldɪŋ/",
+      "pos": "n.",
+      "meaning": "建筑物",
+      "example": "That building is very tall.",
+      "exampleZh": "那栋楼很高。"
+    },
+    {
+      "word": "rebuilt",
+      "formula": "re + build 过去式",
+      "phonetic": "/ˌriːˈbɪlt/",
+      "pos": "v.",
+      "meaning": "重建了",
+      "example": "The town was rebuilt.",
+      "exampleZh": "小镇被重建了。"
+    }
+  ],
+  "rule": {
+    "formula": "<em>re-</em> = 再…一次　｜　<em>-er</em> 指人",
+    "tip": "和 write 一样：<b>build → rebuild / builder / building</b>。老规律，新复习。"
+  },
+  "nextWord": "shop",
+  "speakRate": 0.85
+}

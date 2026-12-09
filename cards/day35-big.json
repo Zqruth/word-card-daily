@@ -1,0 +1,54 @@
+{
+  "day": 35,
+  "theme": "比较级升级：末尾字母要双写",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "big",
+    "phonetic": "/bɪɡ/",
+    "pos": "adj.",
+    "meaning": "大的",
+    "example": "We live in a big house.",
+    "exampleZh": "我们住在一所大房子里。"
+  },
+  "root": {
+    "part": "big",
+    "meaning": "大的",
+    "logic": "big 是“重读结尾”的短词。加 -er/-est 前，末尾的 g 要先写一个：big → bigg + er → bigger。这叫“双写”。"
+  },
+  "family": [
+    {
+      "word": "bigger",
+      "formula": "big → bigg + er",
+      "phonetic": "/ˈbɪɡə(r)/",
+      "pos": "adj.",
+      "meaning": "更大的",
+      "example": "This box is bigger.",
+      "exampleZh": "这个盒子更大。"
+    },
+    {
+      "word": "biggest",
+      "formula": "big → bigg + est",
+      "phonetic": "/ˈbɪɡɪst/",
+      "pos": "adj.",
+      "meaning": "最大的",
+      "example": "It is the biggest one.",
+      "exampleZh": "它是最大的那个。"
+    },
+    {
+      "word": "bigness",
+      "formula": "big + ness",
+      "phonetic": "/ˈbɪɡnəs/",
+      "pos": "n.",
+      "meaning": "大",
+      "example": "The bigness of the cake amazed us.",
+      "exampleZh": "蛋糕之大让我们惊讶。"
+    }
+  ],
+  "rule": {
+    "formula": "重读短词：先<em>双写末尾字母</em>，再加 -er/-est",
+    "tip": "big → <b>bigger / biggest</b>（双写 g），和 sad → sadder（双写 d）一个道理。"
+  },
+  "nextWord": "easy",
+  "speakRate": 0.85
+}

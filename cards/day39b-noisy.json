@@ -1,0 +1,54 @@
+{
+  "day": 39,
+  "theme": "复习日：noisy 也守变 i 规矩",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "noisy",
+    "phonetic": "/ˈnɔɪzi/",
+    "pos": "adj.",
+    "meaning": "吵闹的",
+    "example": "The classroom is noisy.",
+    "exampleZh": "教室很吵。"
+  },
+  "root": {
+    "part": "noisy",
+    "meaning": "吵闹的",
+    "logic": "noisy 也是 y 结尾。noisily（吵闹地）、noisiness（吵闹这件事）、noisiest（最吵的）。它的词根是 noise（噪音）。"
+  },
+  "family": [
+    {
+      "word": "noisily",
+      "formula": "noisy → noisi + ly",
+      "phonetic": "/ˈnɔɪzɪli/",
+      "pos": "adv.",
+      "meaning": "吵闹地",
+      "example": "The kids played noisily.",
+      "exampleZh": "孩子们吵吵闹闹地玩。"
+    },
+    {
+      "word": "noisiness",
+      "formula": "noisy → noisi + ness",
+      "phonetic": "/ˈnɔɪzinəs/",
+      "pos": "n.",
+      "meaning": "吵闹",
+      "example": "The noisiness bothered me.",
+      "exampleZh": "吵闹声让我心烦。"
+    },
+    {
+      "word": "noisiest",
+      "formula": "noisy → noisi + est",
+      "phonetic": "/ˈnɔɪziɪst/",
+      "pos": "adj.",
+      "meaning": "最吵的",
+      "example": "This is the noisiest room.",
+      "exampleZh": "这是最吵的房间。"
+    }
+  ],
+  "rule": {
+    "formula": "y 结尾形容词：<em>y → i</em> 再挂尾巴",
+    "tip": "<b>noisy → noisily / noisiness</b>，和 lucky → luckily 一模一样。"
+  },
+  "nextWord": "care",
+  "speakRate": 0.85
+}

@@ -1,0 +1,63 @@
+{
+  "day": 39,
+  "theme": "复习日：-ly 副词，y 结尾先变 i",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "lucky",
+    "phonetic": "/ˈlʌki/",
+    "pos": "adj.",
+    "meaning": "幸运的",
+    "example": "You are a lucky boy.",
+    "exampleZh": "你是个幸运的男孩。"
+  },
+  "root": {
+    "part": "lucky",
+    "meaning": "幸运的",
+    "logic": "day36 学过 lucky。y 结尾挂尾巴要先变 i：luckily（幸运地）、luckiness（幸运这件事）、luckiest（最幸运的）。"
+  },
+  "family": [
+    {
+      "word": "luckily",
+      "formula": "lucky → lucki + ly",
+      "phonetic": "/ˈlʌkɪli/",
+      "pos": "adv.",
+      "meaning": "幸运地",
+      "example": "Luckily, nobody was hurt.",
+      "exampleZh": "幸运的是，没人受伤。"
+    },
+    {
+      "word": "luckiness",
+      "formula": "lucky → lucki + ness",
+      "phonetic": "/ˈlʌkinəs/",
+      "pos": "n.",
+      "meaning": "幸运",
+      "example": "We wished her luckiness.",
+      "exampleZh": "我们祝她好运。"
+    },
+    {
+      "word": "unlucky",
+      "formula": "un + lucky",
+      "phonetic": "/ʌnˈlʌki/",
+      "pos": "adj.",
+      "meaning": "不幸的",
+      "example": "It was an unlucky day.",
+      "exampleZh": "那是不走运的一天。"
+    },
+    {
+      "word": "luckiest",
+      "formula": "lucky → lucki + est",
+      "phonetic": "/ˈlʌkiɪst/",
+      "pos": "adj.",
+      "meaning": "最幸运的",
+      "example": "He is the luckiest one.",
+      "exampleZh": "他是最幸运的那个。"
+    }
+  ],
+  "rule": {
+    "formula": "y 结尾：<em>y → i</em>，再挂 -ly / -ness / -est",
+    "tip": "day36 的 lucky 回来复习：<b>lucky → luckily / luckiness</b>。变 i 的规矩，你已经见过三次了。"
+  },
+  "nextWord": "noisy",
+  "speakRate": 0.85
+}

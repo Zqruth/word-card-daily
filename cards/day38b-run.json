@@ -1,0 +1,54 @@
+{
+  "day": 38,
+  "theme": "复习日：双写再练 run",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "run",
+    "phonetic": "/rʌn/",
+    "pos": "v.",
+    "meaning": "跑",
+    "example": "I run every morning.",
+    "exampleZh": "我每天早上跑步。"
+  },
+  "root": {
+    "part": "run",
+    "meaning": "跑",
+    "logic": "run 末尾重读，双写 n：runner（跑步的人）、running（跑步这件事）。runway 是复合词（run + way）。"
+  },
+  "family": [
+    {
+      "word": "runner",
+      "formula": "run → runn + er",
+      "phonetic": "/ˈrʌnə(r)/",
+      "pos": "n.",
+      "meaning": "跑步的人",
+      "example": "He is a fast runner.",
+      "exampleZh": "他跑得很快。"
+    },
+    {
+      "word": "running",
+      "formula": "run → runn + ing",
+      "phonetic": "/ˈrʌnɪŋ/",
+      "pos": "n.",
+      "meaning": "跑步",
+      "example": "Running is good exercise.",
+      "exampleZh": "跑步是很好的锻炼。"
+    },
+    {
+      "word": "runway",
+      "formula": "run + way",
+      "phonetic": "/ˈrʌnweɪ/",
+      "pos": "n.",
+      "meaning": "跑道",
+      "example": "The plane is on the runway.",
+      "exampleZh": "飞机在跑道上。"
+    }
+  ],
+  "rule": {
+    "formula": "重读短词：<em>双写末尾</em> + -er/-ing",
+    "tip": "<b>run → runner / running</b>（双写 n），和 shop → shopper 一个样。"
+  },
+  "nextWord": "lucky",
+  "speakRate": 0.85
+}

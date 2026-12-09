@@ -1,0 +1,63 @@
+{
+  "day": 37,
+  "theme": "复习日：re- 再来一次",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "write",
+    "phonetic": "/raɪt/",
+    "pos": "v.",
+    "meaning": "写",
+    "example": "I write a letter.",
+    "exampleZh": "我写一封信。"
+  },
+  "root": {
+    "part": "write",
+    "meaning": "写",
+    "logic": "day13 学过 re- = 再一次。write → rewrite（重写）。再加 -er 指人（writer 作家）、加 -ing 指这件事（writing 写作）。"
+  },
+  "family": [
+    {
+      "word": "rewrite",
+      "formula": "re + write",
+      "phonetic": "/ˌriːˈraɪt/",
+      "pos": "v.",
+      "meaning": "重写",
+      "example": "Please rewrite this sentence.",
+      "exampleZh": "请重写这个句子。"
+    },
+    {
+      "word": "writer",
+      "formula": "write + er",
+      "phonetic": "/ˈraɪtə(r)/",
+      "pos": "n.",
+      "meaning": "作家",
+      "example": "He is a famous writer.",
+      "exampleZh": "他是位著名作家。"
+    },
+    {
+      "word": "writing",
+      "formula": "write + ing",
+      "phonetic": "/ˈraɪtɪŋ/",
+      "pos": "n.",
+      "meaning": "写作",
+      "example": "I like writing stories.",
+      "exampleZh": "我喜欢写故事。"
+    },
+    {
+      "word": "written",
+      "formula": "write 的过去分词",
+      "phonetic": "/ˈrɪtn/",
+      "pos": "adj.",
+      "meaning": "写好的",
+      "example": "This is a written test.",
+      "exampleZh": "这是一场笔试。"
+    }
+  ],
+  "rule": {
+    "formula": "<em>re-</em> = 再…一次　｜　<em>-er</em> 指人　｜　<em>-ing</em> 指事",
+    "tip": "写字的三种身份：<b>writer</b>（写的人）、<b>writing</b>（写这件事）、<b>rewrite</b>（再写一次）。"
+  },
+  "nextWord": "build",
+  "speakRate": 0.85
+}

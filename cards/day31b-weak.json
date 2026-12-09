@@ -1,0 +1,63 @@
+{
+  "day": 31,
+  "theme": "形容词 + -ness：同一棵树，四种戴法",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "weak",
+    "phonetic": "/wiːk/",
+    "pos": "adj.",
+    "meaning": "虚弱的",
+    "example": "The old man is weak.",
+    "exampleZh": "那位老人很虚弱。"
+  },
+  "root": {
+    "part": "weak",
+    "meaning": "虚弱的",
+    "logic": "weak 是树干。挂 -ness 变 weakness（虚弱这件事），挂 -ly 变 weakly（虚弱地），加 -er/-est 变比较级。同一棵树，四种戴法。"
+  },
+  "family": [
+    {
+      "word": "weakness",
+      "formula": "weak + ness",
+      "phonetic": "/ˈwiːknəs/",
+      "pos": "n.",
+      "meaning": "虚弱",
+      "example": "His weakness worried his mother.",
+      "exampleZh": "他的虚弱让妈妈很担心。"
+    },
+    {
+      "word": "weakly",
+      "formula": "weak + ly",
+      "phonetic": "/ˈwiːkli/",
+      "pos": "adv.",
+      "meaning": "虚弱地",
+      "example": "The baby smiled weakly.",
+      "exampleZh": "宝宝虚弱地笑了笑。"
+    },
+    {
+      "word": "weaker",
+      "formula": "weak + er",
+      "phonetic": "/ˈwiːkə(r)/",
+      "pos": "adj.",
+      "meaning": "更虚弱的",
+      "example": "He is weaker after the illness.",
+      "exampleZh": "他病后更虚弱了。"
+    },
+    {
+      "word": "weakest",
+      "formula": "weak + est",
+      "phonetic": "/ˈwiːkɪst/",
+      "pos": "adj.",
+      "meaning": "最虚弱的",
+      "example": "This is the weakest link.",
+      "exampleZh": "这是最薄弱的一环。"
+    }
+  ],
+  "rule": {
+    "formula": "形容词 + <em>-ness</em> = 名词　｜　+ <em>-ly</em> = 副词",
+    "tip": "和昨天的 sad → sadness 一样：<b>weak → weakness</b>。记住一个，就记住一串。"
+  },
+  "nextWord": "kind",
+  "speakRate": 0.85
+}

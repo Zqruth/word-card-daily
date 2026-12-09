@@ -1,0 +1,63 @@
+{
+  "day": 32,
+  "theme": "-ness 再练：y 结尾先变 i",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "tidy",
+    "phonetic": "/ˈtaɪdi/",
+    "pos": "adj.",
+    "meaning": "整洁的",
+    "example": "Your room is tidy.",
+    "exampleZh": "你的房间很整洁。"
+  },
+  "root": {
+    "part": "tidy",
+    "meaning": "整洁的",
+    "logic": "tidy 是树干，y 结尾。挂尾巴前先把 y 变成 i：tidiness、tidily、tidier。这条“变 i”的规矩，day17 的 easy → easily 就学过。"
+  },
+  "family": [
+    {
+      "word": "tidiness",
+      "formula": "tidy → tidi + ness",
+      "phonetic": "/ˈtaɪdinəs/",
+      "pos": "n.",
+      "meaning": "整洁",
+      "example": "I like the tidiness of her desk.",
+      "exampleZh": "我喜欢她书桌的整洁。"
+    },
+    {
+      "word": "tidily",
+      "formula": "tidy → tidi + ly",
+      "phonetic": "/ˈtaɪdɪli/",
+      "pos": "adv.",
+      "meaning": "整洁地",
+      "example": "She put her books away tidily.",
+      "exampleZh": "她把书收拾得整整齐齐。"
+    },
+    {
+      "word": "untidy",
+      "formula": "un + tidy",
+      "phonetic": "/ˌʌnˈtaɪdi/",
+      "pos": "adj.",
+      "meaning": "不整洁的",
+      "example": "His desk looks untidy.",
+      "exampleZh": "他的书桌看起来不整洁。"
+    },
+    {
+      "word": "tidier",
+      "formula": "tidy → tidi + er",
+      "phonetic": "/ˈtaɪdiə(r)/",
+      "pos": "adj.",
+      "meaning": "更整洁的",
+      "example": "This room is tidier now.",
+      "exampleZh": "这个房间现在更整洁了。"
+    }
+  ],
+  "rule": {
+    "formula": "y 结尾：先变 <em>y → i</em>，再挂尾巴",
+    "tip": "复习 day17 的规矩：<b>easy → easily</b> 先变 i。今天 <b>tidy → tidiness / tidily / tidier</b> 也一样。"
+  },
+  "nextWord": "colour",
+  "speakRate": 0.85
+}

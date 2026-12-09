@@ -1,0 +1,63 @@
+{
+  "day": 31,
+  "theme": "形容词 + -ness：把「什么样」变成「这件事」",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "sad",
+    "phonetic": "/sæd/",
+    "pos": "adj.",
+    "meaning": "难过的",
+    "example": "I feel sad on rainy days.",
+    "exampleZh": "下雨天我觉得难过。"
+  },
+  "root": {
+    "part": "sad",
+    "meaning": "难过的",
+    "logic": "sad 是树干，意思是“难过”。给它挂上 -ness，就变成 sadness——“难过”这件事。形容词变名词，意思没变，词性变了。"
+  },
+  "family": [
+    {
+      "word": "sadness",
+      "formula": "sad + ness",
+      "phonetic": "/ˈsædnəs/",
+      "pos": "n.",
+      "meaning": "难过",
+      "example": "Her sadness did not last long.",
+      "exampleZh": "她的难过没有持续太久。"
+    },
+    {
+      "word": "sadly",
+      "formula": "sad + ly",
+      "phonetic": "/ˈsædli/",
+      "pos": "adv.",
+      "meaning": "难过地",
+      "example": "He looked at me sadly.",
+      "exampleZh": "他难过地看着我。"
+    },
+    {
+      "word": "sadder",
+      "formula": "sad + der",
+      "phonetic": "/ˈsædə(r)/",
+      "pos": "adj.",
+      "meaning": "更难过的",
+      "example": "I feel sadder today.",
+      "exampleZh": "我今天更难过。"
+    },
+    {
+      "word": "saddest",
+      "formula": "sad + dest",
+      "phonetic": "/ˈsædɪst/",
+      "pos": "adj.",
+      "meaning": "最难过的",
+      "example": "It was the saddest day.",
+      "exampleZh": "那是最难过的一天。"
+    }
+  ],
+  "rule": {
+    "formula": "形容词 + <em>-ness</em> = …这件事（名词）",
+    "tip": "把 -ness 搬到别的词上：weak → <b>weakness</b>（虚弱），kind → <b>kindness</b>（善良）。规则一模一样。"
+  },
+  "nextWord": "weak",
+  "speakRate": 0.85
+}

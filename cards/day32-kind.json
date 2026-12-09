@@ -1,0 +1,63 @@
+{
+  "day": 32,
+  "theme": "-ness 再练一遍：老树干，新尾巴",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "kind",
+    "phonetic": "/kaɪnd/",
+    "pos": "adj.",
+    "meaning": "友善的",
+    "example": "She is kind to everyone.",
+    "exampleZh": "她对每个人都很友善。"
+  },
+  "root": {
+    "part": "kind",
+    "meaning": "友善的",
+    "logic": "kind 是树干。day5 我们给它戴过 un- 帽子（unkind）。今天挂 -ness：kindness，“友善”这件事。"
+  },
+  "family": [
+    {
+      "word": "kindness",
+      "formula": "kind + ness",
+      "phonetic": "/ˈkaɪndnəs/",
+      "pos": "n.",
+      "meaning": "善良",
+      "example": "Thank you for your kindness.",
+      "exampleZh": "谢谢你的善意。"
+    },
+    {
+      "word": "kindly",
+      "formula": "kind + ly",
+      "phonetic": "/ˈkaɪndli/",
+      "pos": "adv.",
+      "meaning": "友善地",
+      "example": "He spoke kindly to the child.",
+      "exampleZh": "他和孩子说话很和气。"
+    },
+    {
+      "word": "unkind",
+      "formula": "un + kind",
+      "phonetic": "/ˌʌnˈkaɪnd/",
+      "pos": "adj.",
+      "meaning": "不友善的",
+      "example": "That was an unkind word.",
+      "exampleZh": "那是句不友善的话。"
+    },
+    {
+      "word": "kindest",
+      "formula": "kind + est",
+      "phonetic": "/ˈkaɪndɪst/",
+      "pos": "adj.",
+      "meaning": "最友善的",
+      "example": "She is the kindest teacher.",
+      "exampleZh": "她是最友善的老师。"
+    }
+  ],
+  "rule": {
+    "formula": "形容词 + <em>-ness</em> = …的品质（名词）",
+    "tip": "kind 之前戴过 un- 帽子变 <b>unkind</b>。今天再挂 -ness 变 <b>kindness</b>。老树干，新尾巴。"
+  },
+  "nextWord": "tidy",
+  "speakRate": 0.85
+}

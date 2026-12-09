@@ -1,0 +1,63 @@
+{
+  "day": 36,
+  "theme": "复习日：-y 老树干 health",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "health",
+    "phonetic": "/helθ/",
+    "pos": "n.",
+    "meaning": "健康",
+    "example": "Health is important.",
+    "exampleZh": "健康很重要。"
+  },
+  "root": {
+    "part": "health",
+    "meaning": "健康",
+    "logic": "health 在 day10 出现过。今天加 -y 变 healthy（健康的），戴 un- 变 unhealthy（不健康的），再挂 -ly、-ness。"
+  },
+  "family": [
+    {
+      "word": "healthy",
+      "formula": "health + y",
+      "phonetic": "/ˈhelθi/",
+      "pos": "adj.",
+      "meaning": "健康的",
+      "example": "Eat well and stay healthy.",
+      "exampleZh": "好好吃饭，保持健康。"
+    },
+    {
+      "word": "unhealthy",
+      "formula": "un + healthy",
+      "phonetic": "/ʌnˈhelθi/",
+      "pos": "adj.",
+      "meaning": "不健康的",
+      "example": "Too much sugar is unhealthy.",
+      "exampleZh": "糖吃太多不健康。"
+    },
+    {
+      "word": "healthily",
+      "formula": "healthy → healthi + ly",
+      "phonetic": "/ˈhelθɪli/",
+      "pos": "adv.",
+      "meaning": "健康地",
+      "example": "The children eat healthily.",
+      "exampleZh": "孩子们吃得很健康。"
+    },
+    {
+      "word": "healthiness",
+      "formula": "healthy → healthi + ness",
+      "phonetic": "/ˈhelθinəs/",
+      "pos": "n.",
+      "meaning": "健康",
+      "example": "We care about healthiness.",
+      "exampleZh": "我们关心身体健康。"
+    }
+  ],
+  "rule": {
+    "formula": "名词 + <em>-y</em> = 形容词；再挂 <em>-ly / -ness</em>",
+    "tip": "健康树的四顶帽子：<b>healthy / unhealthy / healthily / healthiness</b>。"
+  },
+  "nextWord": "write",
+  "speakRate": 0.85
+}

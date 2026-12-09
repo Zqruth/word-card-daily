@@ -1,0 +1,54 @@
+{
+  "day": 35,
+  "theme": "比较级升级：y 结尾先变 i",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "easy",
+    "phonetic": "/ˈiːzi/",
+    "pos": "adj.",
+    "meaning": "容易的",
+    "example": "This question is easy.",
+    "exampleZh": "这道题很容易。"
+  },
+  "root": {
+    "part": "easy",
+    "meaning": "容易的",
+    "logic": "easy 是 y 结尾。比较级要先把 y 变成 i：easy → easier、easiest。这条规矩 day17 就学过（easy → easily）。"
+  },
+  "family": [
+    {
+      "word": "easier",
+      "formula": "easy → easi + er",
+      "phonetic": "/ˈiːziə(r)/",
+      "pos": "adj.",
+      "meaning": "更容易的",
+      "example": "This one is easier.",
+      "exampleZh": "这道更容易。"
+    },
+    {
+      "word": "easiest",
+      "formula": "easy → easi + est",
+      "phonetic": "/ˈiːziɪst/",
+      "pos": "adj.",
+      "meaning": "最容易的",
+      "example": "It is the easiest question.",
+      "exampleZh": "这是最容易的一题。"
+    },
+    {
+      "word": "easily",
+      "formula": "easy → easi + ly",
+      "phonetic": "/ˈiːzɪli/",
+      "pos": "adv.",
+      "meaning": "容易地",
+      "example": "I finished it easily.",
+      "exampleZh": "我轻轻松松就完成了。"
+    }
+  ],
+  "rule": {
+    "formula": "y 结尾：<em>y → i</em>，再加 -er/-est/-ly",
+    "tip": "复习 day17：<b>easy → easily</b>。今天加比较级 <b>easier / easiest</b>，同一条规矩。"
+  },
+  "nextWord": "luck",
+  "speakRate": 0.85
+}

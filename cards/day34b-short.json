@@ -1,0 +1,63 @@
+{
+  "day": 34,
+  "theme": "规则比较级：同一把尺子量短词",
+  "stage": "小学四五年级 · 每日 2 词",
+  "date": "",
+  "base": {
+    "word": "short",
+    "phonetic": "/ʃɔːt/",
+    "pos": "adj.",
+    "meaning": "短的；矮的",
+    "example": "This pencil is short.",
+    "exampleZh": "这支铅笔很短。"
+  },
+  "root": {
+    "part": "short",
+    "meaning": "短的",
+    "logic": "short 也是短词，直接加 -er/-est：shorter、shortest。挂 -ness 变 shortness（短这件事），挂 -ly 变 shortly（不久）。"
+  },
+  "family": [
+    {
+      "word": "shorter",
+      "formula": "short + er",
+      "phonetic": "/ˈʃɔːtə(r)/",
+      "pos": "adj.",
+      "meaning": "更短的",
+      "example": "This rope is shorter.",
+      "exampleZh": "这根绳子更短。"
+    },
+    {
+      "word": "shortest",
+      "formula": "short + est",
+      "phonetic": "/ˈʃɔːtɪst/",
+      "pos": "adj.",
+      "meaning": "最短的",
+      "example": "It is the shortest one.",
+      "exampleZh": "它是最短的那个。"
+    },
+    {
+      "word": "shortly",
+      "formula": "short + ly",
+      "phonetic": "/ˈʃɔːtli/",
+      "pos": "adv.",
+      "meaning": "不久",
+      "example": "The train will leave shortly.",
+      "exampleZh": "火车不久就要开了。"
+    },
+    {
+      "word": "shortness",
+      "formula": "short + ness",
+      "phonetic": "/ˈʃɔːtnəs/",
+      "pos": "n.",
+      "meaning": "短",
+      "example": "The shortness of the rope is a problem.",
+      "exampleZh": "绳子太短是个问题。"
+    }
+  ],
+  "rule": {
+    "formula": "短词 + <em>-er / -est</em> = 更…／最…",
+    "tip": "和 tall → taller → tallest 一模一样：<b>short → shorter → shortest</b>。一次学会，到处能用。"
+  },
+  "nextWord": "big",
+  "speakRate": 0.85
+}
