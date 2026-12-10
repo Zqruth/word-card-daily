@@ -1,0 +1,97 @@
+{
+  "g": 7,
+  "theme": "复习日：复数 + 冠词",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "数量与冠词一起练",
+  "date": "",
+  "lead": "今天复习。把“几个”和“一个”放一起说：一个用 a/an，多个要变复数，别混着来。",
+  "formula": {
+    "big": "一个 → <em>a / an + 单数</em>　｜　多个 → <em>复数（别加 a）</em>",
+    "say": "a book · books · an apple · apples"
+  },
+  "points": [
+    {
+      "lab": "一个",
+      "txt": "单数前加 a 或 an：a book、an apple。",
+      "ex": "I have a book.",
+      "exZh": "我有一本书。"
+    },
+    {
+      "lab": "多个",
+      "txt": "复数前不加 a/an，名词变复数。",
+      "ex": "I have three books.",
+      "exZh": "我有三本书。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "a books",
+      "good": "books / a book",
+      "why": "a 后面只能跟单数。"
+    },
+    {
+      "bad": "two apple",
+      "good": "two apples",
+      "why": "两个以上名词要变复数。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I have an apple and two books.",
+      "zh": "我有一个苹果和两本书。"
+    },
+    {
+      "en": "There are three children and a dog.",
+      "zh": "有三个孩子和一只狗。"
+    },
+    {
+      "en": "She has two boxes and an egg.",
+      "zh": "她有两个盒子和一个鸡蛋。"
+    }
+  ],
+  "diyHint": "写一句带 a/an，再写一句带复数，注意别把 a 和复数放一起。",
+  "rule": {
+    "formula": "一个加 a/an，多个变复数，a 不跟复数",
+    "tip": "先数一数：一个就加 a/an，两个以上就把名词变复数，a/an 要拿掉。"
+  },
+  "nextG": "There be 句型",
+  "speakRate": 0.85,
+  "table": {
+    "title": "单复数配对练",
+    "heads": [
+      "一个",
+      "多个",
+      "中文"
+    ],
+    "rows": [
+      [
+        "a book",
+        "books",
+        "书"
+      ],
+      [
+        "an apple",
+        "apples",
+        "苹果"
+      ],
+      [
+        "a box",
+        "boxes",
+        "盒子"
+      ],
+      [
+        "a baby",
+        "babies",
+        "婴儿"
+      ],
+      [
+        "a child",
+        "children",
+        "孩子"
+      ]
+    ],
+    "marks": {
+      "4,1": "child → children"
+    }
+  }
+}

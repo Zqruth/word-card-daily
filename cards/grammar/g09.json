@@ -1,0 +1,98 @@
+{
+  "g": 9,
+  "theme": "There be 就近 + 否定疑问",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "There be 的否定和提问",
+  "date": "",
+  "lead": "There be 也会“变脸”：否定加 not，提问把 be 提到前面；碰到两样东西，be 跟着最近的那个走。",
+  "formula": {
+    "big": "否定 <em>There isn't / aren't</em>　｜　疑问 <em>Is / Are there…?</em>",
+    "say": "There isn't a cat. / Are there any cats?"
+  },
+  "points": [
+    {
+      "lab": "否定",
+      "txt": "在 be 后加 not：isn't / aren't。",
+      "ex": "There isn't a cat in the room.",
+      "exZh": "房间里没有猫。"
+    },
+    {
+      "lab": "疑问",
+      "txt": "把 is/are 提到 there 前，句尾加问号。",
+      "ex": "Is there a park near here?",
+      "exZh": "这附近有公园吗？"
+    },
+    {
+      "lab": "就近原则",
+      "txt": "两样东西时，be 跟最近的那个一致。",
+      "ex": "There is a book and two pens.",
+      "exZh": "有一本书和两支笔。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "There isn't two books.",
+      "good": "There aren't two books.",
+      "why": "复数否定用 aren't。"
+    },
+    {
+      "bad": "There are a book and a pen.",
+      "good": "There is a book and a pen.",
+      "why": "最近的是 a book，用 is。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "Is there a bank near here? Yes, there is.",
+      "zh": "这附近有银行吗？有的。"
+    },
+    {
+      "en": "Are there any apples? No, there aren't.",
+      "zh": "有苹果吗？没有。"
+    },
+    {
+      "en": "There is a desk and two chairs.",
+      "zh": "有一张桌子和两把椅子。"
+    }
+  ],
+  "diyHint": "用 There isn't 和 Are there…? 各写一句。",
+  "rule": {
+    "formula": "就近看第一个名词 · 否定加 not · 疑问 be 提前",
+    "tip": "两样东西看最近的定 is/are；变否定加 not；变疑问把 be 挪到 there 前面。"
+  },
+  "nextG": "复习日：阶段综合",
+  "speakRate": 0.85,
+  "table": {
+    "title": "三种句式",
+    "heads": [
+      "句式",
+      "结构",
+      "例句",
+      "中文"
+    ],
+    "rows": [
+      [
+        "肯定",
+        "There is / are…",
+        "There is a book.",
+        "有一本书。"
+      ],
+      [
+        "否定",
+        "There isn't / aren't…",
+        "There isn't a book.",
+        "没有书。"
+      ],
+      [
+        "疑问",
+        "Is / Are there…?",
+        "Are there any books?",
+        "有书吗？"
+      ]
+    ],
+    "marks": {
+      "1,1": "is not = isn't",
+      "2,1": "疑问把 be 提前"
+    }
+  }
+}

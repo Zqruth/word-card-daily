@@ -1,0 +1,92 @@
+{
+  "g": 4,
+  "theme": "名词单数变复数（规则）",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "名词复数：加 s 还是 es",
+  "date": "",
+  "lead": "一个是一个，两个以上要“分身”。大多数词尾巴加 -s 就行，几个特殊尾巴要加 -es。",
+  "formula": {
+    "big": "一个 → 多个：一般 + <em>-s</em>；s/x/ch/sh 结尾 + <em>-es</em>",
+    "say": "book → books · bus → buses"
+  },
+  "points": [
+    {
+      "lab": "一般加 s",
+      "txt": "直接在词尾加 -s，读作 /s/ 或 /z/。",
+      "ex": "I have two books.",
+      "exZh": "我有两本书。"
+    },
+    {
+      "lab": "加 es",
+      "txt": "s / x / ch / sh 结尾加 -es，多读一个音节 /ɪz/。",
+      "ex": "There are three boxes.",
+      "exZh": "有三个盒子。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "two book",
+      "good": "two books",
+      "why": "两个以上，名词要加 s。"
+    },
+    {
+      "bad": "a buses",
+      "good": "a bus / buses",
+      "why": "一个用单数 a bus，多个用 buses。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I have two pens and three books.",
+      "zh": "我有两支笔和三本书。"
+    },
+    {
+      "en": "There are four boxes on the desk.",
+      "zh": "桌上有四个盒子。"
+    },
+    {
+      "en": "She watches TV after school.",
+      "zh": "她放学后看电视。（三单也加 es）"
+    }
+  ],
+  "diyHint": "写出 3 个名词的复数形式，再用其中一个说一句“我有……”。",
+  "rule": {
+    "formula": "名词 + <em>-s / -es</em> = 多个",
+    "tip": "一个不加，多个才加。s / x / ch / sh 结尾要加 -es，读起来多一个“衣兹”。"
+  },
+  "nextG": "名词复数（不规则 + y 结尾）",
+  "speakRate": 0.85,
+  "table": {
+    "title": "复数怎么变",
+    "heads": [
+      "情况",
+      "变化",
+      "例词",
+      "复数"
+    ],
+    "rows": [
+      [
+        "一般情况",
+        "加 -s",
+        "book / pen / dog",
+        "books / pens / dogs"
+      ],
+      [
+        "s, x 结尾",
+        "加 -es",
+        "bus / box",
+        "buses / boxes"
+      ],
+      [
+        "ch, sh 结尾",
+        "加 -es",
+        "watch / dish",
+        "watches / dishes"
+      ]
+    ],
+    "marks": {
+      "1,1": "读 /ɪz/",
+      "2,1": "读 /ɪz/"
+    }
+  }
+}

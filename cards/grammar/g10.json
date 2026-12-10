@@ -1,0 +1,95 @@
+{
+  "g": 10,
+  "theme": "阶段复习：人称+be+名词+There be",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "前九天语法大盘点",
+  "date": "",
+  "lead": "十天了，今天把学过的全串起来：谁（代词）、是（be）、几个（复数）、有（There be）。一棵树，全挂上。",
+  "formula": {
+    "big": "代词定“谁” · be 定“是” · 复数定“几个” · There be 定“有”",
+    "say": "I am · two books · There is / are"
+  },
+  "points": [
+    {
+      "lab": "先找主语",
+      "txt": "句子先圈出“谁”，决定代词和 be 的形式。",
+      "ex": "He is my friend.",
+      "exZh": "他是我的朋友。"
+    },
+    {
+      "lab": "再数数量",
+      "txt": "一个用单数+a/an，多个变复数。",
+      "ex": "There are three books.",
+      "exZh": "有三本书。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "There are a cat.",
+      "good": "There is a cat.",
+      "why": "一只猫用 is。"
+    },
+    {
+      "bad": "He are happy.",
+      "good": "He is happy.",
+      "why": "he 配 is。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I am Lily. This is my book.",
+      "zh": "我是莉莉。这是我的书。"
+    },
+    {
+      "en": "There are two cats and a dog.",
+      "zh": "有两只猫和一只狗。"
+    },
+    {
+      "en": "She has three apples and an egg.",
+      "zh": "她有三个苹果和一个鸡蛋。"
+    }
+  ],
+  "diyHint": "自己写三句，分别用上：人称代词、There be、名词复数。",
+  "rule": {
+    "formula": "一句英文 = 谁 + 是/做 + 什么 + 在哪里",
+    "tip": "把学过的语法当工具箱：写句子时挨个拿出来检查——代词对不对、be 对不对、复数加了没。"
+  },
+  "nextG": "一般现在时（非三单）",
+  "speakRate": 0.85,
+  "table": {
+    "title": "一张总表",
+    "heads": [
+      "语法点",
+      "核心",
+      "例句"
+    ],
+    "rows": [
+      [
+        "人称代词",
+        "主格/宾格/物主",
+        "I like her book."
+      ],
+      [
+        "be 动词",
+        "I am / he is / we are",
+        "They are happy."
+      ],
+      [
+        "名词复数",
+        "+s / +es / 特殊",
+        "two children"
+      ],
+      [
+        "a / an",
+        "元音用 an",
+        "an apple"
+      ],
+      [
+        "There be",
+        "is 单 / are 复",
+        "There are two cats."
+      ]
+    ],
+    "marks": {}
+  }
+}

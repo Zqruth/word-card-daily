@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G08 There is / There are · 每日语法点</title>
+<style>
+  :root{
+    --ink:#1f2328; --ink-2:#57606a; --ink-3:#8b949e;
+    --line:#e3e6ea; --paper:#ffffff; --page:#f4f5f7;
+    --accent:#b45309; --accent-2:#c2410c; --accent-bg:#fdf7ef; --accent-line:#f0dcc0;
+    --warn:#b42318; --warn-bg:#fef3f2; --warn-line:#fecdca; --ok:#067647; --ok-bg:#ecfdf3;
+    --sans:-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+    --mono:"SF Mono",Consolas,"Courier New",monospace;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--page); color:var(--ink); font-family:var(--sans);
+    font-size:16px; line-height:1.62; padding:20px 14px 60px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{max-width:760px; margin:0 auto; background:var(--paper);
+    border-radius:14px; border:1px solid var(--line); padding:24px 26px 26px}
+
+  /* ---------- 页眉 ---------- */
+  .head{display:flex; align-items:flex-start; justify-content:space-between; gap:14px; padding-bottom:13px; border-bottom:2px solid var(--ink)}
+  .head h1{margin:0 0 3px; font-size:18.5px; font-weight:700; letter-spacing:.2px}
+  .head .sub{margin:0; font-size:12.5px; color:var(--ink-2)}
+  .g-tag{flex:0 0 auto; text-align:right; font-size:12px; color:var(--ink-2); line-height:1.85}
+  .g-tag b{display:block; font-family:var(--mono); font-size:19px; font-weight:700; color:var(--ink); letter-spacing:1px}
+  .checkline{display:inline-flex; align-items:center; gap:5px; font-size:11.5px}
+  .checkline i{width:12px; height:12px; border:1.5px solid var(--ink-3); border-radius:3px; display:inline-block}
+
+  .lead{margin:15px 0 0; font-size:13.5px; color:var(--ink-2); background:#f8f9fa; border-left:3px solid var(--accent-line); padding:9px 12px; border-radius:0 6px 6px 0; line-height:1.7}
+  .lead b{color:var(--accent); font-weight:600}
+
+  /* ---------- 核心公式卡 ---------- */
+  .formula{
+    margin-top:16px; text-align:center; background:var(--accent-bg);
+    border:1.5px solid var(--accent); border-radius:14px; padding:15px 18px 14px; position:relative;
+  }
+  .formula .lab{position:absolute; top:-9px; left:50%; transform:translateX(-50%); background:var(--paper); padding:0 8px; font-size:10.5px; letter-spacing:2px; color:var(--accent); white-space:nowrap}
+  .formula .big{font-size:20px; font-weight:700; color:var(--accent); line-height:1.55; letter-spacing:.3px}
+  .formula .big em{font-style:normal; color:var(--accent-2); border-bottom:2px solid var(--accent); padding:0 2px}
+  .formula .say{font-size:13px; color:var(--ink-2); margin-top:6px}
+  .formula .spk{margin-top:9px}
+
+  /* ---------- 对照表 ---------- */
+  .tablewrap{margin-top:16px; border:1px solid var(--line); border-radius:11px; overflow:hidden}
+  .tablewrap .tt{font-size:11px; letter-spacing:1.5px; color:var(--ink-3); padding:8px 12px; background:#fafbfc; border-bottom:1px solid var(--line)}
+  table{border-collapse:collapse; width:100%; font-size:13.5px}
+  th,td{padding:7px 8px; text-align:center; border-bottom:1px solid var(--line); line-height:1.4}
+  th{background:#f6f7f9; font-size:11.5px; color:var(--ink-2); font-weight:600}
+  td:first-child,th:first-child{text-align:left; white-space:nowrap; font-weight:600; background:#fbfcfd}
+  tr:last-child td{border-bottom:0}
+  td .en{font-weight:600; letter-spacing:.2px}
+  td .zh{display:block; font-size:11px; color:var(--ink-3)}
+  td.mark{background:var(--ok-bg)}
+  td.warncell{background:var(--warn-bg)}
+
+  /* ---------- 要点卡 ---------- */
+  .points{list-style:none; margin:16px 0 0; padding:0; display:flex; flex-direction:column; gap:9px}
+  .points li{border:1px solid var(--line); border-radius:11px; padding:10px 13px 11px; background:#fff; position:relative}
+  .points li.hi{border-color:var(--accent-line); background:#fffdfa}
+  .points .lab{display:inline-block; font-family:var(--mono); font-size:11px; color:var(--accent); background:var(--accent-bg); border:1px solid var(--accent-line); border-radius:5px; padding:0 7px; margin-bottom:6px}
+  .points .txt{font-size:14px; color:var(--ink); line-height:1.6}
+  .points .txt b{color:var(--accent-2)}
+  .points .ex{font-size:13px; color:#3d444d; margin-top:5px}
+  .points .ex .z{display:block; font-size:11.5px; color:var(--ink-3)}
+  .points .sp{position:absolute; right:11px; top:11px}
+
+  /* ---------- 易错对比 ---------- */
+  .compare{margin-top:16px; border:1px solid var(--warn-line); background:var(--warn-bg); border-radius:11px; padding:11px 14px 13px}
+  .compare .tt{font-size:11px; letter-spacing:1.5px; color:var(--warn); margin-bottom:8px; font-weight:600}
+  .cmp-row{display:flex; align-items:center; gap:9px; flex-wrap:wrap; padding:5px 0; font-size:13.5px}
+  .cmp-row + .cmp-row{border-top:1px dashed var(--warn-line)}
+  .cmp-row .bad{color:var(--warn); text-decoration:line-through; opacity:.8}
+  .cmp-row .arw{color:var(--ink-3)}
+  .cmp-row .good{color:var(--ok); font-weight:700}
+  .cmp-row .why{flex:1 1 100%; font-size:11.5px; color:var(--ink-2); padding-left:2px}
+
+  /* ---------- 例句连读 ---------- */
+  .examples{margin-top:16px}
+  .examples .tt{font-size:11px; letter-spacing:1.5px; color:var(--ink-3); margin-bottom:8px}
+  .ex-line{display:flex; align-items:center; gap:9px; border:1px solid var(--line); border-radius:10px; padding:8px 10px; margin-bottom:7px}
+  .ex-line .t{flex:1 1 auto; font-size:13.5px}
+  .ex-line .t .z{display:block; font-size:11.5px; color:var(--ink-3)}
+
+  /* ---------- 朗读按钮 ---------- */
+  .spk{
+    -webkit-appearance:none; appearance:none; cursor:pointer;
+    display:inline-flex; align-items:center; justify-content:center; gap:5px;
+    min-width:38px; min-height:38px; padding:0 10px;
+    border:1px solid var(--line); border-radius:9px; background:#fff;
+    color:var(--ink-2); font-family:var(--sans); font-size:12.5px;
+    transition:background .12s,border-color .12s,color .12s;
+  }
+  .spk:hover{border-color:var(--ink-3); color:var(--ink)}
+  .spk:active{background:#eef0f2}
+  .spk.on{background:var(--ink); border-color:var(--ink); color:#fff}
+  .spk svg{width:15px; height:15px; flex:0 0 auto; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+  .spk.sm{min-width:32px; min-height:32px; padding:0 7px}
+  .spk.sm svg{width:13px; height:13px}
+  .readrow{display:flex; gap:8px; justify-content:center; margin-top:14px; flex-wrap:wrap}
+  .readrow .spk{min-width:120px; height:36px; min-height:36px}
+  .readrow .spk svg{width:14px; height:14px}
+
+  /* ---------- 仿写留白 ---------- */
+  .diy{margin-top:16px; border:1.5px dashed #c3c9d0; border-radius:11px; background:#fcfcfd; padding:12px 14px 14px}
+  .diy .tag{display:inline-block; font-size:11px; letter-spacing:1px; color:var(--ink-3); margin-bottom:8px}
+  .diy .tag b{color:var(--accent); font-weight:600}
+  .diy-row{display:flex; align-items:flex-end; gap:8px; margin-top:9px}
+  .diy-row .n{font-family:var(--mono); font-size:11px; color:#b0b6bd; flex:0 0 auto; padding-bottom:6px}
+  .diy-row .f{flex:1 1 auto; border-bottom:1.5px dotted #b9c0c8; height:26px}
+  .diy-hint{margin:10px 0 0; font-size:11.5px; color:var(--ink-3); line-height:1.7}
+
+  /* ---------- 规律总结 ---------- */
+  .rule{margin-top:20px; background:var(--ink); color:#fff; border-radius:12px; padding:15px 17px}
+  .rule .lab{font-size:10.5px; letter-spacing:2px; color:#b6bec8; margin-bottom:7px}
+  .rule .f{font-size:16px; font-weight:600; line-height:1.75}
+  .rule .f em{font-style:normal; color:#fbbf6a}
+  .rule .tip{margin:10px 0 0; padding-top:10px; border-top:1px solid #3a4048; font-size:13px; color:#d3d9e0; line-height:1.72}
+  .rule .tip b{color:#fff; font-weight:600}
+
+  .foot{margin-top:16px; padding-top:11px; border-top:1px dashed #d8dce1; display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap}
+  .foot .next{font-size:12.5px; color:var(--ink-2)}
+  .foot .next b{font-family:var(--mono); color:var(--accent); font-size:13.5px}
+  .foot .stars{font-size:12px; color:var(--ink-3); letter-spacing:2px}
+
+  .toast{position:fixed; left:50%; bottom:22px; transform:translateX(-50%) translateY(10px);
+    background:var(--ink); color:#fff; font-size:13px; padding:9px 16px; border-radius:9px;
+    opacity:0; pointer-events:none; transition:opacity .2s,transform .2s; z-index:99; max-width:88vw}
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
+
+  @media (max-width:480px){
+    body{padding:8px 0 40px; font-size:15px}
+    .sheet{border-radius:0; border-left:0; border-right:0; padding:18px 15px 24px}
+    .head h1{font-size:16px}
+    .formula .big{font-size:17px}
+    table{font-size:12px}
+    th,td{padding:6px 4px}
+    .points .sp{min-width:44px; min-height:44px}
+    .ex-line .spk{min-width:44px; min-height:44px}
+  }
+  @media print{
+    @page{size:A4; margin:12mm 11mm}
+    body{background:#fff; padding:0; font-size:12pt}
+    .sheet{max-width:none; border:0; border-radius:0; padding:0}
+    .spk,.readrow,.toast{display:none !important}
+    .formula,.tablewrap,.points,.compare,.examples,.diy,.rule{break-inside:avoid}
+    .formula{background:#fff; border:1.5px solid var(--ink)}
+    .formula .big,.formula .big em{color:var(--ink)}
+    .formula .lab{color:var(--ink-3)}
+    .compare{background:#fff; border-color:#9aa2ab}
+    .cmp-row .bad{color:var(--ink-3)}
+    .cmp-row .good{color:var(--ink)}
+    .rule{background:#fff; color:var(--ink); border:1.5px solid var(--ink)}
+    .rule .lab{color:var(--ink-3)}
+    .rule .f em{color:var(--ink); font-weight:700}
+    .rule .tip{color:var(--ink-2); border-top-color:var(--line)}
+    .rule .tip b{color:var(--ink)}
+    .diy{border-color:#9aa2ab; background:#fff}
+  }
+</style>
+</head>
+<body>
+<main class="sheet" id="sheet"></main>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   语法记录贴数据（由 gen_grammar.py 注入替换本 CARD 块）
+   ============================================================ */
+const CARD = {
+  "g": 8,
+  "theme": "There be（一般现在）",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "There is / There are",
+  "date": "",
+  "lead": "说“某地有某物”，英语不说“有”，说 There is / There are。一个用 is，多个用 are。",
+  "formula": {
+    "big": "<em>There is<\/em> + 单数　｜　<em>There are<\/em> + 复数",
+    "say": "There is a book. / There are two books."
+  },
+  "points": [
+    {
+      "lab": "There is",
+      "txt": "后面跟一个东西（单数）。",
+      "ex": "There is a pen on the desk.",
+      "exZh": "桌上有一支笔。"
+    },
+    {
+      "lab": "There are",
+      "txt": "后面跟两个以上（复数）。",
+      "ex": "There are many students.",
+      "exZh": "有很多学生。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "There are a book.",
+      "good": "There is a book.",
+      "why": "一个东西用 is。"
+    },
+    {
+      "bad": "There is two cats.",
+      "good": "There are two cats.",
+      "why": "两个以上用 are。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "There is a tree near my home.",
+      "zh": "我家附近有一棵树。"
+    },
+    {
+      "en": "There are four people in my family.",
+      "zh": "我家有四口人。"
+    },
+    {
+      "en": "There is some water in the cup.",
+      "zh": "杯子里有些水。"
+    }
+  ],
+  "diyHint": "用 There is 和 There are 各写一句，说说你房间里有什么。",
+  "rule": {
+    "formula": "There + <em>be<\/em> + 名词 + 地点",
+    "tip": "看 be 后面第一个名词：一个用 is，多个用 are。地点放最后。"
+  },
+  "nextG": "There be 就近与否定疑问",
+  "speakRate": 0.85,
+  "table": {
+    "title": "There be 怎么选",
+    "heads": [
+      "后面的名词",
+      "用",
+      "例句",
+      "中文"
+    ],
+    "rows": [
+      [
+        "一个（单数）",
+        "There is",
+        "There is a cat.",
+        "有一只猫。"
+      ],
+      [
+        "多个（复数）",
+        "There are",
+        "There are three cats.",
+        "有三只猫。"
+      ],
+      [
+        "不可数",
+        "There is",
+        "There is some milk.",
+        "有一些牛奶。"
+      ]
+    ],
+    "marks": {
+      "0,1": "单数用 is",
+      "1,1": "复数用 are"
+    }
+  }
+};
+
+/* ============================================================
+   语音（与单词卡一致）
+   ============================================================ */
+const S = { synth: window.speechSynthesis || null, voice: null, active: null, queue: [],
+  supported: !!(window.speechSynthesis && window.SpeechSynthesisUtterance) };
+function pickVoice(){
+  if(!S.synth) return;
+  const list = S.synth.getVoices() || [];
+  if(!list.length) return;
+  const prefers = [
+    v => /en-US/i.test(v.lang) && /samantha|aria|jenny|zira|google us|natural/i.test(v.name),
+    v => /en-US/i.test(v.lang), v => /^en/i.test(v.lang)
+  ];
+  for(const t of prefers){ const hit = list.find(t); if(hit){ S.voice = hit; return; } }
+}
+if(S.supported){ pickVoice(); S.synth.onvoiceschanged = pickVoice; }
+function clearOn(){ if(S.active){ S.active.classList.remove("on"); S.active = null; } }
+function runQueue(){ if(S.queue.length){ S.queue.shift()(); } }
+function utter(text, onDone){
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US"; u.rate = CARD.speakRate || 0.85; u.pitch = 1;
+  if(S.voice) u.voice = S.voice;
+  u.onend = onDone; u.onerror = onDone;
+  setTimeout(() => S.synth.speak(u), 30);
+}
+function say(text, btn){
+  if(!S.supported){ toast("这个浏览器不支持朗读，请用 Chrome / Edge / Safari 打开"); return; }
+  if(!text) return;
+  S.queue = []; S.synth.cancel(); clearOn();
+  if(btn){ btn.classList.add("on"); S.active = btn; }
+  utter(text, () => clearOn());
+}
+function readAll(){
+  if(!S.supported){ toast("这个浏览器不支持朗读，请用 Chrome / Edge / Safari 打开"); return; }
+  S.synth.cancel(); clearOn();
+  const all = document.querySelector("[data-readall]");
+  if(all){ all.classList.add("on"); S.active = all; }
+  const items = [];
+  (CARD.table ? CARD.table.rows.slice(1) : []).forEach(r => r.slice(1).forEach(x => x && items.push(x)));
+  (CARD.points||[]).forEach(p => items.push(p.ex));
+  (CARD.examples||[]).forEach(e => { items.push(e.en); });
+  S.queue = items.map(t => () => utter(t, runQueue));
+  runQueue();
+}
+let tt = null;
+function toast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(tt); tt = setTimeout(() => el.classList.remove("show"), 2400);
+}
+
+/* ============================================================
+   渲染
+   ============================================================ */
+const SPK = `<svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const attr = s => esc(s).replace(/'/g, "&#39;");
+function btn(text, label, cls){
+  return `<button class="spk ${cls||""}" data-say="${attr(text)}" title="点击朗读" aria-label="朗读 ${attr(text)}">${SPK}${label ? `<span>${esc(label)}</span>` : ""}</button>`;
+}
+function diyRows(n){ return Array.from({length:n},(_,i)=>`<div class="diy-row"><span class="n">${i+1}</span><div class="f"></div></div>`).join(""); }
+
+function render(){
+  const c = CARD;
+  const tableHtml = c.table ? `
+    <div class="tablewrap">
+      <div class="tt">${esc(c.table.title||"")}</div>
+      <table>
+        <thead><tr>${c.table.heads.map(h=>`<th>${h}</th>`).join("")}</tr></thead>
+        <tbody>${c.table.rows.map((r,ri)=>`<tr>${r.map((cell,ci)=>{
+          const key = ri+","+ci;
+          const note = c.table.marks && c.table.marks[key];
+          const cls = note ? " class='mark'" : "";
+          return `<td${cls}><span class="en">${esc(cell)}</span>${note?`<span class="zh">${esc(note)}</span>`:""}</td>`;
+        }).join("")}</tr>`).join("")}</tbody>
+      </table>
+    </div>` : "";
+
+  const pointsHtml = (c.points&&c.points.length) ? `
+    <ul class="points">${c.points.map(p=>`
+      <li><span class="lab">${esc(p.lab)}</span>
+        <span class="sp">${btn(p.ex, "", "sm")}</span>
+        <div class="txt">${p.txt}</div>
+        <div class="ex">${esc(p.ex)}<span class="z">${esc(p.exZh||"")}</span></div>
+      </li>`).join("")}</ul>` : "";
+
+  const compareHtml = (c.compare&&c.compare.length) ? `
+    <div class="compare">
+      <div class="tt">易错提醒 · 别踩坑</div>
+      ${c.compare.map(x=>`
+        <div class="cmp-row">
+          <span class="bad">${esc(x.bad)}</span><span class="arw">→</span><span class="good">${esc(x.good)}</span>
+          <span class="why">${esc(x.why)}</span>
+        </div>`).join("")}
+    </div>` : "";
+
+  const exHtml = (c.examples&&c.examples.length) ? `
+    <div class="examples">
+      <div class="tt">跟读例句 · 读一遍再自己说一遍</div>
+      ${c.examples.map(e=>`
+        <div class="ex-line"><span class="t">${esc(e.en)}<span class="z">${esc(e.zh)}</span></span>${btn(e.en,"","sm")}</div>`).join("")}
+      <div class="readrow">
+        ${btn((c.examples[0]||{}).en||"", "跟读例句")}
+        <button class="spk" data-readall aria-label="整组连读">${SPK}<span>整组连读</span></button>
+      </div>
+    </div>` : "";
+
+  document.getElementById("sheet").innerHTML = `
+  <header class="head">
+    <div>
+      <h1>每日语法点 · 小记录贴</h1>
+      <p class="sub">${esc(c.stage)}　·　${esc(c.theme)}</p>
+    </div>
+    <div class="g-tag">
+      <b>G ${esc(String(c.g).padStart(2,"0"))}</b>
+      <span class="checkline"><i></i>今日已读</span>
+      <div>${esc(c.date || "____ / ____")}</div>
+    </div>
+  </header>
+
+  <p class="lead">${c.lead}</p>
+
+  <div class="formula">
+    <span class="lab">今 日 语 法 点</span>
+    <div class="big">${c.formula.big}</div>
+    <div class="say">${esc(c.formula.say||"")}</div>
+    ${btn(c.formula.say||c.formula.big.replace(/<[^>]+>/g,""), "读一遍")}
+  </div>
+
+  ${tableHtml}
+  ${pointsHtml}
+  ${compareHtml}
+  ${exHtml}
+
+  <div class="diy">
+    <span class="tag">自己<b>造</b>两句 · 用今天的语法</span>
+    ${diyRows(2)}
+    <p class="diy-hint">${esc(c.diyHint||"照着例子，自己写两句，写完读一遍。")}</p>
+  </div>
+
+  <section class="rule">
+    <div class="lab">一 句 话 记 牢</div>
+    <div class="f">${c.rule.formula}</div>
+    <p class="tip">${c.rule.tip}</p>
+  </section>
+
+  <footer class="foot">
+    <div class="next">明日语法点　<b>${esc(c.nextG||"—")}</b></div>
+    <div class="stars">☆☆☆☆☆ 今天读了几遍？</div>
+  </footer>`;
+}
+
+document.addEventListener("click", e => {
+  if(e.target.closest("[data-readall]")){ readAll(); return; }
+  const b = e.target.closest("[data-say]");
+  if(b) say(b.getAttribute("data-say"), b);
+});
+window.addEventListener("beforeunload", () => { if(S.synth) S.synth.cancel(); });
+render();
+</script>
+</body>
+</html>

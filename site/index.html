@@ -27,6 +27,10 @@
   <h1>单词思维导图 · 每日学习卡</h1>
   <p class="sub">每天 2 个母词，记一个会一串。点「打开跟读」可听发音。</p>
   <ul id="list"></ul>
+
+  <h1 style="margin-top:32px">每日语法点 · 小记录贴</h1>
+  <p class="sub">每天 1 个语法点，课内到课外，螺旋巩固。</p>
+  <ul id="glist"></ul>
   <p class="tip">本页为学习卡索引，图片可长按保存打印成 A4 小记录贴。</p>
 </div>
 <script>
@@ -111,6 +115,23 @@ const CARDS = [
   ["day40b-hope","DAY 40","hope 词族","阶段大复习：会一串词"]
 ];
 document.getElementById("list").innerHTML = CARDS.map(c =>
+  `<li><img src="${c[0]}.png" alt="${c[2]}"><div class="t">
+    <div class="d">${c[1]}</div><div class="w">${c[2]}</div><div class="m">${c[3]}</div>
+  </div><a class="go" href="${c[0]}.html">打开跟读</a></li>`).join("");
+
+const GCARDS = [
+  ["g01","G 01","人称代词","主格/宾格/物主代词四格表"],
+  ["g02","G 02","be 动词","I am / you are / he is"],
+  ["g03","G 03","人称 + be","复习日：老朋友配对"],
+  ["g04","G 04","名词复数（规则）","加 -s / -es"],
+  ["g05","G 05","名词复数（特殊）","y→ies / man→men"],
+  ["g06","G 06","a 和 an","元音前用 an"],
+  ["g07","G 07","复数 + 冠词","复习日：数量与冠词"],
+  ["g08","G 08","There be","There is / There are"],
+  ["g09","G 09","There be 否定疑问","就近原则"],
+  ["g10","G 10","阶段大盘点","人称+be+名词+There be"]
+];
+document.getElementById("glist").innerHTML = GCARDS.map(c =>
   `<li><img src="${c[0]}.png" alt="${c[2]}"><div class="t">
     <div class="d">${c[1]}</div><div class="w">${c[2]}</div><div class="m">${c[3]}</div>
   </div><a class="go" href="${c[0]}.html">打开跟读</a></li>`).join("");

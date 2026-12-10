@@ -1,0 +1,142 @@
+{
+  "g": 1,
+  "theme": "人称代词四格表",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "人称代词",
+  "date": "",
+  "lead": "同一个人，站的位置不同，样子就不同。做<b>主语</b>用主格，做<b>宾语</b>用宾格，“…的”还要分能不能单独站。",
+  "formula": {
+    "big": "主格做主语 · 宾格做宾语 · 物主代词表“的”",
+    "say": "I / me / my / mine"
+  },
+  "points": [
+    {
+      "lab": "主格",
+      "txt": "放在<b>动词前</b>，表示“谁做的”。",
+      "ex": "I like apples.",
+      "exZh": "我喜欢苹果。"
+    },
+    {
+      "lab": "宾格",
+      "txt": "放在<b>动词或介词后</b>，表示“给谁、看见谁”。",
+      "ex": "He helps me.",
+      "exZh": "他帮我。"
+    },
+    {
+      "lab": "形容词性物主代词",
+      "txt": "后面<b>必须跟名词</b>，像给名词戴帽子。",
+      "ex": "This is my book.",
+      "exZh": "这是我的书。"
+    },
+    {
+      "lab": "名词性物主代词",
+      "txt": "后面<b>不跟名词</b>，自己就能当名词用。",
+      "ex": "This book is mine.",
+      "exZh": "这本书是我的。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "This is my.",
+      "good": "This is mine.",
+      "why": "my 后必须加名词；单独站用 mine。"
+    },
+    {
+      "bad": "The bag is our.",
+      "good": "The bag is ours.",
+      "why": "our 后要加名词；句尾单独用 ours。"
+    },
+    {
+      "bad": "It's her's.",
+      "good": "It's hers.",
+      "why": "hers 不加撇号，直接写 hers。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "This is my book. It's mine.",
+      "zh": "这是我的书。它是我的。"
+    },
+    {
+      "en": "Her bag is red. Hers is red, too.",
+      "zh": "她的包是红的。她的也是红的。"
+    },
+    {
+      "en": "We help them, and they help us.",
+      "zh": "我们帮他们，他们也帮我们。"
+    }
+  ],
+  "diyHint": "照着表格，自己写一句“这是我的…”和一句“这是他的…”，两种物主代词各用一遍。",
+  "rule": {
+    "formula": "形容词性物主代词 <em>+ 名词</em>　｜　名词性物主代词 <em>= 物主代词 + 名词</em>",
+    "tip": "记口诀：<b>后面跟名词，用 my / your / our；后面不跟，用 mine / yours / ours</b>。his 和 its 两格一样，不用改。"
+  },
+  "nextG": "be 动词与人称搭配",
+  "speakRate": 0.85,
+  "table": {
+    "title": "四代人称 · 四种样子",
+    "heads": [
+      "人称",
+      "主格<br>（做主语）",
+      "宾格<br>（做宾语）",
+      "形容词性物主代词<br>（…的 + 名词）",
+      "名词性物主代词<br>（…的，后不接名词）"
+    ],
+    "rows": [
+      [
+        "我",
+        "I",
+        "me",
+        "my",
+        "mine"
+      ],
+      [
+        "你 / 你们",
+        "you",
+        "you",
+        "your",
+        "yours"
+      ],
+      [
+        "他",
+        "he",
+        "him",
+        "his",
+        "his"
+      ],
+      [
+        "她",
+        "she",
+        "her",
+        "her",
+        "hers"
+      ],
+      [
+        "它",
+        "it",
+        "it",
+        "its",
+        "its"
+      ],
+      [
+        "我们",
+        "we",
+        "us",
+        "our",
+        "ours"
+      ],
+      [
+        "他们 / 她们 / 它们",
+        "they",
+        "them",
+        "their",
+        "theirs"
+      ]
+    ],
+    "marks": {
+      "2,4": "his 两格同形",
+      "5,4": "ours（不是 our）",
+      "6,4": "theirs（不是 their）"
+    }
+  }
+}

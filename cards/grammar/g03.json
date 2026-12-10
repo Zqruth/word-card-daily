@@ -1,0 +1,95 @@
+{
+  "g": 3,
+  "theme": "复习日：代词 + be 动词",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "人称 + be 一起练",
+  "date": "",
+  "lead": "今天不出新语法。把前两天的“谁”和“是”放在一起，读一遍、换着说一遍，越说越顺。",
+  "formula": {
+    "big": "谁（主格） + be 动词 = 一句完整的话",
+    "say": "I am / He is / They are"
+  },
+  "points": [
+    {
+      "lab": "做主语",
+      "txt": "主格站在动词前面：I / he / she / they。",
+      "ex": "They are my classmates.",
+      "exZh": "他们是我的同学。"
+    },
+    {
+      "lab": "做宾语",
+      "txt": "宾格站在动词后：me / him / her / them。",
+      "ex": "I know them.",
+      "exZh": "我认识他们。"
+    },
+    {
+      "lab": "表“的”",
+      "txt": "my / his / her + 名词；mine / hers / theirs 单独用。",
+      "ex": "That pen is hers.",
+      "exZh": "那支笔是她的。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "He am my friend.",
+      "good": "He is my friend.",
+      "why": "主语 he 配 is。"
+    },
+    {
+      "bad": "This is she book.",
+      "good": "This is her book.",
+      "why": "后面有名词，用 her。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I am Lily. She is my mom.",
+      "zh": "我是莉莉。她是我妈妈。"
+    },
+    {
+      "en": "He is my teacher. I like him.",
+      "zh": "他是我的老师。我喜欢他。"
+    },
+    {
+      "en": "They are my friends. Their bags are big.",
+      "zh": "他们是我的朋友。他们的包很大。"
+    }
+  ],
+  "diyHint": "把 I / he / they 各配一个 be 动词，再各加一个宾格，写成三句。",
+  "rule": {
+    "formula": "主格配 be，宾格跟动词，物主代词看后面有没有名词",
+    "tip": "每句话先找三样东西：<b>谁是主语、be 怎么说、有没有“的”</b>。找齐了，句子就搭好了。"
+  },
+  "nextG": "名词变复数（规则）",
+  "speakRate": 0.85,
+  "table": {
+    "title": "老朋友配对",
+    "heads": [
+      "主格",
+      "be",
+      "合起来",
+      "意思"
+    ],
+    "rows": [
+      [
+        "I",
+        "am",
+        "I am",
+        "我是"
+      ],
+      [
+        "he / she / it",
+        "is",
+        "He is / She is / It is",
+        "他/她/它是"
+      ],
+      [
+        "you / we / they",
+        "are",
+        "You are / We are / They are",
+        "你是/我们是/他们是"
+      ]
+    ],
+    "marks": {}
+  }
+}

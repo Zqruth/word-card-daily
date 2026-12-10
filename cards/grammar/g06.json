@@ -1,0 +1,98 @@
+{
+  "g": 6,
+  "theme": "a 和 an",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "a 还是 an",
+  "date": "",
+  "lead": "“一个”有两个样子：a 和 an。选哪个，不看字母，看它后面那个音是“元音”还是“辅音”。",
+  "formula": {
+    "big": "辅音前用 <em>a</em>　｜　元音音素前用 <em>an</em>",
+    "say": "a book · an apple"
+  },
+  "points": [
+    {
+      "lab": "看音不看字母",
+      "txt": "后面第一个音是元音（a/e/i/o/u 的发音）用 an。",
+      "ex": "an hour（h 不发音，开头是元音）",
+      "exZh": "一小时"
+    },
+    {
+      "lab": "辅音用 a",
+      "txt": "其他情况都用 a。",
+      "ex": "a useful book（开头发 /juː/，是辅音音）",
+      "exZh": "一本有用的书"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "a apple",
+      "good": "an apple",
+      "why": "apple 开头是元音音，用 an。"
+    },
+    {
+      "bad": "an book",
+      "good": "a book",
+      "why": "book 开头是辅音音，用 a。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I have an apple and a banana.",
+      "zh": "我有一个苹果和一根香蕉。"
+    },
+    {
+      "en": "There is an egg on the plate.",
+      "zh": "盘子上有一个鸡蛋。"
+    },
+    {
+      "en": "He is an English teacher.",
+      "zh": "他是一位英语老师。"
+    }
+  ],
+  "diyHint": "写出 3 个 an 开头的词（如 an orange），再说一句。",
+  "rule": {
+    "formula": "元音音素前 <em>an</em>，辅音音素前 <em>a</em>",
+    "tip": "记“元音用 an”：a / e / i / o / u 开头的音。注意 hour、honest 这类 h 不发音的词，也用 an。"
+  },
+  "nextG": "复习日：名词复数 + 冠词",
+  "speakRate": 0.85,
+  "table": {
+    "title": "a / an 对照",
+    "heads": [
+      "用 a",
+      "中文",
+      "用 an",
+      "中文"
+    ],
+    "rows": [
+      [
+        "a book",
+        "一本书",
+        "an apple",
+        "一个苹果"
+      ],
+      [
+        "a pen",
+        "一支笔",
+        "an egg",
+        "一个鸡蛋"
+      ],
+      [
+        "a cat",
+        "一只猫",
+        "an orange",
+        "一个橙子"
+      ],
+      [
+        "a student",
+        "一个学生",
+        "an old man",
+        "一位老人"
+      ]
+    ],
+    "marks": {
+      "0,2": "an + 元音音素开头",
+      "3,2": "an old man（看发音 o）"
+    }
+  }
+}

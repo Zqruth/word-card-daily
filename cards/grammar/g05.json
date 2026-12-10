@@ -1,0 +1,110 @@
+{
+  "g": 5,
+  "theme": "名词复数（不规则 + y 结尾）",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "不按规矩变的复数",
+  "date": "",
+  "lead": "有些词不听话，变复数不是加 -s，而是自己换样子。见一个记一个，见多了就顺了。",
+  "formula": {
+    "big": "辅音 + y → <em>-ies</em>　｜　少数词整体变（man → men）",
+    "say": "baby → babies · man → men"
+  },
+  "points": [
+    {
+      "lab": "y 结尾",
+      "txt": "辅音字母 + y，把 y 变 i 再加 -es。",
+      "ex": "The baby has two candies.",
+      "exZh": "宝宝有两颗糖。"
+    },
+    {
+      "lab": "整体变",
+      "txt": "man/woman/child 换内部字母或加 -ren，不能加 -s。",
+      "ex": "Two men are here.",
+      "exZh": "两个男人在这儿。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "two mans",
+      "good": "two men",
+      "why": "man 的复数是 men，不是 mans。"
+    },
+    {
+      "bad": "babys",
+      "good": "babies",
+      "why": "辅音+y 结尾，变 y 为 i 加 es。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The children are happy.",
+      "zh": "孩子们很开心。"
+    },
+    {
+      "en": "I see two women and three men.",
+      "zh": "我看见两个女人和三个男人。"
+    },
+    {
+      "en": "There are some babies in the room.",
+      "zh": "房间里有几个婴儿。"
+    }
+  ],
+  "diyHint": "写出 man / child / baby 的复数，各说一句。",
+  "rule": {
+    "formula": "多数加 -s/-es，少数<b>整体变</b>：man→men, child→children",
+    "tip": "不复数的词不多，把这几个特殊的记牢，剩下的按规矩加 -s 就行。"
+  },
+  "nextG": "a 和 an 的用法",
+  "speakRate": 0.85,
+  "table": {
+    "title": "特殊复数表",
+    "heads": [
+      "单数",
+      "复数",
+      "记法",
+      "例句"
+    ],
+    "rows": [
+      [
+        "baby",
+        "babies",
+        "辅音+y → ies",
+        "The babies are sleeping."
+      ],
+      [
+        "city",
+        "cities",
+        "辅音+y → ies",
+        "There are two cities."
+      ],
+      [
+        "man",
+        "men",
+        "整体变",
+        "The men are working."
+      ],
+      [
+        "woman",
+        "women",
+        "整体变",
+        "The women are singing."
+      ],
+      [
+        "child",
+        "children",
+        "加 -ren",
+        "The children are playing."
+      ],
+      [
+        "foot",
+        "feet",
+        "整体变",
+        "My feet are tired."
+      ]
+    ],
+    "marks": {
+      "2,1": "man → men（不是 mans）",
+      "4,1": "child → children"
+    }
+  }
+}

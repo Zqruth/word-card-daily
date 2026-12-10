@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 推送当天卡片
+      - name: 推送当天单词卡（2 张）
         env:
           DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
           DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
@@ -33,9 +33,19 @@ jobs:
           export TZ_DATE=$(TZ=Asia/Shanghai date +%F)
           python scripts/push_today.py
 
+      - name: 推送当天语法点（1 条）
+        env:
+          DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
+          DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
+        run: |
+          set -e
+          export TZ_DATE=$(TZ=Asia/Shanghai date +%F)
+          python scripts/push_grammar_today.py
+
       - name: 台账回传（防重推的关键）
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add cards/.push-log.jsonl
+          if [ -f cards/grammar/.push-log.jsonl ]; then git add cards/grammar/.push-log.jsonl; fi
           git diff --cached --quiet || (git commit -m "push log $(TZ=Asia/Shanghai date +%F)" && git push)

@@ -1,0 +1,116 @@
+{
+  "g": 2,
+  "theme": "be 动词与人称搭配",
+  "stage": "小学四五年级 · 每日 1 个语法点",
+  "title": "be 动词 am / is / are",
+  "date": "",
+  "lead": "“是”在英语里会变脸：跟着主语换样子。记住一句口诀，走到哪儿都不会错。",
+  "formula": {
+    "big": "I <em>am</em> · you <em>are</em> · he/she/it <em>is</em>",
+    "say": "I am · you are · he is"
+  },
+  "points": [
+    {
+      "lab": "口诀",
+      "txt": "我是 <b>am</b>，你是 <b>are</b>，他她它用 <b>is</b>；我们、你们、他们全用 <b>are</b>。",
+      "ex": "I am, you are, he is.",
+      "exZh": "我是，你是，他是。"
+    },
+    {
+      "lab": "缩写",
+      "txt": "I'm = I am，he's = he is，they're = they are。",
+      "ex": "She's my mom.",
+      "exZh": "她是我妈妈。"
+    }
+  ],
+  "compare": [
+    {
+      "bad": "He am my friend.",
+      "good": "He is my friend.",
+      "why": "he 只能配 is，不能配 am。"
+    },
+    {
+      "bad": "I are happy.",
+      "good": "I am happy.",
+      "why": "I 永远配 am。"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I am Tom. This is my friend.",
+      "zh": "我是汤姆。这是我的朋友。"
+    },
+    {
+      "en": "We are pupils. They are our teachers.",
+      "zh": "我们是学生。他们是我们的老师。"
+    },
+    {
+      "en": "It is a dog. It is cute.",
+      "zh": "它是一只狗。它很可爱。"
+    }
+  ],
+  "diyHint": "用 am / is / are 各写一句介绍自己和家人。",
+  "rule": {
+    "formula": "I + <em>am</em>　｜　he/she/it + <em>is</em>　｜　you/we/they + <em>are</em>",
+    "tip": "主语决定 be 动词，不看后面。先把主语圈出来，再选 am / is / are。"
+  },
+  "nextG": "复习日：人称代词 + be 动词",
+  "speakRate": 0.85,
+  "table": {
+    "title": "谁 配 哪个 be",
+    "heads": [
+      "主语",
+      "be 动词",
+      "例句",
+      "中文"
+    ],
+    "rows": [
+      [
+        "I（我）",
+        "am",
+        "I am a student.",
+        "我是学生。"
+      ],
+      [
+        "you（你/你们）",
+        "are",
+        "You are my friend.",
+        "你是我的朋友。"
+      ],
+      [
+        "he（他）",
+        "is",
+        "He is tall.",
+        "他很高。"
+      ],
+      [
+        "she（她）",
+        "is",
+        "She is my sister.",
+        "她是我姐姐。"
+      ],
+      [
+        "it（它）",
+        "is",
+        "It is a cat.",
+        "它是一只猫。"
+      ],
+      [
+        "we（我们）",
+        "are",
+        "We are happy.",
+        "我们很开心。"
+      ],
+      [
+        "they（他们）",
+        "are",
+        "They are teachers.",
+        "他们是老师。"
+      ]
+    ],
+    "marks": {
+      "1,1": "只有 I 配 am",
+      "2,1": "you 永远配 are"
+    }
+  }
+}
